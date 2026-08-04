@@ -1,0 +1,17 @@
+name: DEV - Build and Push
+ 
+on:
+  push:
+    branches: [feature/*]
+
+permissions:
+  contents: read
+  packages: write
+ 
+jobs:
+  call-build-push:
+    uses: Shoaib720/templates/.github/workflows/docker-build-push-ghcr.yaml@main
+    with:
+      image-name: snip-api
+      push-latest: true
+    secrets: inherit
