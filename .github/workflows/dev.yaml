@@ -15,4 +15,3 @@ jobs:
       image-name: snip-api
       push-latest: true
     secrets: inherit
-    
